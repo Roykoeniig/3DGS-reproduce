@@ -1,0 +1,13 @@
+{
+  "val": [
+    "frame_00008",
+    "frame_00032",
+    "frame_00048"
+  ],
+  "test": [
+    "frame_00012",
+    "frame_00036",
+    "frame_00052"
+  ],
+  "rule": "3 views per held-out split at 1/6, 1/2, 5/6 of the time-ordered list"
+}

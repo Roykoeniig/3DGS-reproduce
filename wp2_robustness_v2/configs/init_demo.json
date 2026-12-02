@@ -1,0 +1,5 @@
+{
+  "note": "demo only: simulated backend on demo_data/room_clean; checks the scheduler, not 3DGS",
+  "max_levels_per_kind": 12,
+  "disk": {"start_gb": 0, "run_gb": 0}
+}

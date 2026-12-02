@@ -1,0 +1,14 @@
+{
+  "protocol": "WP2 protocol v2",
+  "split_sha256": "87bf4e70a480fb71b335eb923243f15ae8a5a4e80897c2763ddbb7aa72633d40",
+  "views_sha256": "64c49000064cbdd1ca6fa8219cc0ad46b1e8f3643fe9618f54b00ff4e002def4",
+  "normalization_sha256": "26a814868e342e0fb5feab00a8ca260308f3972a925d353187b2ddf238d9b889",
+  "data_sha256": "a8b15c2e86e55a5e9dc2d508c4a89f40275b12d7ccb1977d2aa14127d6c3ae47",
+  "counts": {
+    "train": 48,
+    "val": 8,
+    "test": 8
+  },
+  "created": "2026-12-03T00:06:42",
+  "code_hash": "9b4d783d3055bf3cf15d1a858e86c62ce8c13943e1dfa31b5dfbd27108cbc49d"
+}
